@@ -31,6 +31,13 @@ Ik heb heel lang geprobeerd om alleen cursussen te laten zien in de resultaten b
 ```
 
 Toen kwam ik erachter dat als ik wilde zoeken dat ik op het volgende probleem kwam. elk format wat de tag "Cursus" had had al hun belangrijke informatie in een array die custom.text heette. Hieruit wilde ik de locatie tijd datum en prijs halen. Dit zat allemaal in 1 string dus die moest ik er uit halen met string.split(" ") om alles wat gedivided met een spatie was in een apart gedeelte van een array zetten. Vervolgens waren er ook nog gedeeltes van de string die alleen met . divided waren (ik snap echt niet waren dit zo slecht gedaan was). Dus moest ik nog een keer string splitten maar dan met punt.
+```javascript 
+const myArray = string.split(" ")
+    // string splitten want alles stond in 1 string
+    const string2 = myArray[17]
+    // sommige dingen stonden met punten, retarded dus moest dat ook weer splitten
+    const myArray2 = string2.split(".")
+```
 
 Zo zag de string eruit:
 
