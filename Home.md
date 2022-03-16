@@ -1,6 +1,6 @@
 Dag 3
 
-Ik heb heel lang geprobeerd om Alleen cursussen te laten zien in de resultaten bij mijn applicatie. Ik heb ook gewerkt met array.filter om alleen de cursussen eruit te halen. Dit deed ik op de volgende manier: 
+Ik heb heel lang geprobeerd om alleen cursussen te laten zien in de resultaten bij mijn applicatie. Ik heb ook gewerkt met array.filter om alleen de cursussen eruit te halen. Dit deed ik op de volgende manier: 
 ```javascript 
  let newData = data.results.filter(element => {
                 if (element.formats[0].text === "Cursus") {
