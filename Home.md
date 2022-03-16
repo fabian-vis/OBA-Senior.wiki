@@ -10,6 +10,11 @@ ik moet dan op meer informatie klikken en dan krijg ik het onderin ergens te zie
 
 <img width="779" alt="Schermafbeelding 2022-03-16 om 12 12 29" src="https://user-images.githubusercontent.com/70572501/158577401-f4ecb1d7-ffa7-401a-9371-efa0d00494d8.png">
 
+Uiteindelijk ben ik op deze schets gekomen:
+
+<img width="1177" alt="Schermafbeelding 2022-03-16 om 12 14 45" src="https://user-images.githubusercontent.com/70572501/158577875-a79f4edc-38b6-4180-bf38-d4379eed5b75.png">
+
+
 
 
 Dag 3
@@ -33,6 +38,12 @@ Zo zag de string eruit:
 <img width="640" alt="Schermafbeelding 2022-03-16 om 12 06 19" src="https://user-images.githubusercontent.com/70572501/158576410-4acfdc5e-cbff-4cad-8524-0edb3ed32bcf.png">
 
 
+
+En uiteindelijk is het mij gelukt om die string dus op te splitten en zo duidelijk weer te geven op de pagina
+
+<img width="478" alt="Schermafbeelding 2022-03-16 om 12 16 14" src="https://user-images.githubusercontent.com/70572501/158578111-8733009a-47ad-4a5d-a5bd-fa3ea30c4f94.png">
+
+Het volgende probleem was dat mijn zoekfunctie niet goed werkte omdat custom.text niet op elke gezochte functie werkte zelfs als ik als gefilterd had op cursus. Mijn array.filter() functie werkte alleen kwam ik er achter dat cursus niet classification is. Ik heb er dus voor gekozen om nu alle resultaten te veranderen naar informatieboeken zodat de gebruiker alleen informatie boeken krijgt. Hierdoor leert de gebruiker wat.
 
 
 
