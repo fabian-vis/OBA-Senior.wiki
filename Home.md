@@ -1,4 +1,4 @@
-Dag 1 en 2 
+# Dag 1 en 2 
 
 Deze dagen stonden vooral in het tekenen van designen en Setup. Aan het begin waren er vooral proberen met de wifi en de api connectie. Mijn doel was om oudere mensen gemakkelijk naar een cursus of lezing te laten zoeken zodat zij een duidelijk overzicht hebben van: Waar de cursus is, hoelang die duur, wat die kost etc.
 
@@ -17,7 +17,7 @@ Uiteindelijk ben ik op deze schets gekomen:
 
 
 
-Dag 3
+# Dag 3
 
 Ik heb heel lang geprobeerd om alleen cursussen te laten zien in de resultaten bij mijn applicatie. Ik heb ook gewerkt met array.filter om alleen de cursussen eruit te halen. Dit deed ik op de volgende manier: 
 ```javascript 
